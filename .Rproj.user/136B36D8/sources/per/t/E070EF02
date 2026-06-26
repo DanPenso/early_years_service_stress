@@ -1,0 +1,26 @@
+{
+    "id": "E070EF02",
+    "path": "C:/Users/MSI Katana Gaming/R_assignment_earlyyearsprovision/scripts/01_data_cleaning.R",
+    "project_path": "scripts/01_data_cleaning.R",
+    "type": "r_source",
+    "hash": "154309559",
+    "contents": "",
+    "dirty": false,
+    "created": 1779625435775.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "122,0",
+        "scrollLine": "95"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779460723,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779460723,
+    "read_only": false,
+    "read_only_alternatives": []
+}
